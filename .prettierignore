@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+*.min.js
+*.min.css
+.vscode/
+.idea/
+*.log
+coverage/
+.nyc_output/
+public/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
