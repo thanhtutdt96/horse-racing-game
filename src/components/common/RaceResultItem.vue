@@ -1,10 +1,10 @@
 <template>
   <div class="bg-gray-50 rounded-lg p-4 border border-gray-200">
     <div class="flex justify-between items-center mb-3">
-      <h4 class="font-semibold text-lg text-gray-800">
+      <h4 class="font-semibold text-md text-gray-800">
         Round {{ race.round }} ({{ race.distance }}m)
       </h4>
-      <div class="badge badge-success">Completed</div>
+      <div class="badge badge-sm badge-success">Completed</div>
     </div>
 
     <div class="flex justify-center gap-2 mb-4">
@@ -15,13 +15,13 @@
       >
         <div class="relative mb-2">
           <div
-            class="w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-lg"
+            class="size-12 rounded-full flex items-center justify-center text-white font-bold text-lg"
             :class="getPodiumClass(index)"
           >
             {{ index + 1 }}
           </div>
           <div
-            class="absolute -top-1 -right-1 w-4 h-4 rounded-full border-2 border-white"
+            class="absolute -top-1 -right-1 size-4 rounded-full border-2 border-white"
             :style="{ backgroundColor: result.horse.color }"
           ></div>
         </div>
@@ -50,8 +50,6 @@
             class="hover:bg-gray-50"
             :class="{
               'bg-yellow-50': index === 0,
-              'bg-gray-50': index === 1,
-              'bg-amber-50': index === 2,
             }"
           >
             <td class="text-center font-bold">

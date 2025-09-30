@@ -18,7 +18,7 @@ export const HORSE_COLORS = [
   "#F8C471",
   "#82E0AA",
   "#F1948A",
-  "#85C1E9",
+  "#F8D7DA",
   "#D7DBDD",
   "#A9DFBF",
   "#F9E79F",

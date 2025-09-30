@@ -49,12 +49,12 @@ const buttonClass = computed(() => {
 </script>
 
 <template>
-  <header class="shadow-lg border-b-4 border-blue-500 bg-blue-100">
+  <header class="shadow-lg border-b-4 border-green-500 bg-green-100">
     <div class="container mx-auto p-4">
       <div class="flex items-center justify-between gap-4 flex-wrap">
         <div>
           <h1 class="text-2xl font-bold text-gray-800 flex items-center gap-3">Horse Racing</h1>
-          <div class="flex mt-4 min-h-8">
+          <div class="flex mt-2 min-h-8">
             <div class="flex gap-6 text-md font-medium text-gray-600">
               <div class="flex items-center gap-2">
                 <span class="text-lg">🐎</span>
@@ -76,7 +76,7 @@ const buttonClass = computed(() => {
           <button
             v-if="!allRacesCompleted"
             @click="generateHorses"
-            class="btn btn-secondary btn-lg"
+            class="btn btn-secondary"
             :disabled="gameStarted && !allRacesCompleted"
           >
             Generate Horses
@@ -85,18 +85,14 @@ const buttonClass = computed(() => {
           <button
             v-if="!allRacesCompleted"
             @click="toggleRacing"
-            class="btn btn-lg"
+            class="btn"
             :class="buttonClass"
             :disabled="!canStart && !gameStarted"
           >
-            <span v-if="isRacing" class="text-xl">Pause</span>
-            <span v-else-if="isPaused" class="text-xl">Resume</span>
             {{ buttonText }}
           </button>
 
-          <button v-if="gameStarted" @click="resetGame" class="btn btn-info btn-lg">
-            Reset Game
-          </button>
+          <button v-if="gameStarted" @click="resetGame" class="btn btn-info">Reset Game</button>
         </div>
       </div>
     </div>

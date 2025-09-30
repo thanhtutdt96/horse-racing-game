@@ -1,9 +1,9 @@
 <template>
   <div class="results-panel bg-white border-2 border-gray-200 rounded-lg p-4 h-full">
-    <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">Race Results</h3>
+    <h3 class="text-lg font-bold text-gray-800 mb-4 flex items-center gap-2">Race Results</h3>
 
     <div v-if="completedRaces.length === 0" class="text-center py-8 text-gray-500">
-      <div class="text-lg">No races completed yet</div>
+      <div class="text-md">No races completed yet</div>
       <div class="text-sm mt-1">Results will appear here as races finish</div>
     </div>
 

@@ -1,11 +1,11 @@
 <template>
-  <div class="race-track bg-white border-2 border-blue-300 rounded-lg p-4">
-    <div v-if="currentRace" class="mb-4 text-center">
-      <h3 class="text-2xl font-bold text-green-800 mb-2">
+  <div class="race-track bg-white border-2 border-green-300 rounded-lg p-4">
+    <div v-if="currentRace" class="mb-2 text-center flex items-center gap-2 justify-between">
+      <h3 class="text-lg font-medium text-green-800 mb-2">
         Round {{ currentRace.round }} - {{ currentRace.distance }}m
       </h3>
       <div class="flex justify-center items-center gap-4 mb-2">
-        <div class="badge badge-lg" :class="raceStatusClass">
+        <div class="badge" :class="raceStatusClass">
           {{ raceStatusText }}
         </div>
       </div>
@@ -46,8 +46,8 @@
           class="flex justify-between items-center py-1 px-2 rounded"
           :class="index < 3 ? 'bg-yellow-50' : ''"
         >
-          <div class="flex items-center gap-2">
-            <span class="font-bold text-sm w-6">{{ index + 1 }}.</span>
+          <div class="flex items-center gap-2 text-sm">
+            <span class="font-bold w-6">{{ index + 1 }}.</span>
             <span class="w-3 h-3 rounded-full" :style="{ backgroundColor: horse.color }"></span>
             <span class="font-medium">{{ horse.name }}</span>
           </div>
@@ -60,9 +60,8 @@
       v-if="
         currentRace && currentRace.status === RaceStatus.Completed && currentRace.results.length > 0
       "
-      class="mt-4 text-center animate-bounce"
+      class="mt-4 text-center animate-pulse"
     >
-      <div class="text-2xl">🏁</div>
       <div class="text-lg font-bold text-green-700">Race Complete!</div>
       <div class="text-sm text-gray-600">Winner: {{ currentRace.results[0]?.horse.name }}</div>
     </div>

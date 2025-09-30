@@ -1,5 +1,5 @@
 <template>
-  <div class="relative h-16 w-full bg-green-100 border-b border-green-300 overflow-hidden">
+  <div class="relative h-10 w-full bg-green-100 border-b border-green-300 overflow-hidden">
     <div class="absolute inset-0 bg-gradient-to-r from-green-50 to-green-100">
       <div class="absolute inset-y-0 right-0 w-1 bg-red-600"></div>
       <div class="absolute inset-y-0 left-1/4 w-px bg-gray-300 opacity-50"></div>
@@ -11,12 +11,12 @@
       class="absolute top-1/2 transform transition-all duration-150 ease-linear"
       :style="{
         left: `${horse.position}%`,
-        transform: `translateY(-50%) translateX(-50%)`,
+        transform: `translateY(-30%) translateX(-50%)`,
       }"
     >
       <div class="relative">
         <div
-          class="text-2xl animate-bounce"
+          class="text-xl animate-bounce"
           :class="{ 'animate-pulse': isRunning }"
           :style="{ color: horse.color }"
         >
